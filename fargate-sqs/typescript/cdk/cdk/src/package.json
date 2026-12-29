@@ -1,0 +1,28 @@
+{
+  "name": "express-typescript",
+  "version": "1.0.0",
+  "description": "deploys a typescript express app that interacts with SQS",
+  "main": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aws-samples/serverless-patterns.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prestart": "npm run build",
+    "start": "node .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "GlennChia",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-sqs": "^3.700.0",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
